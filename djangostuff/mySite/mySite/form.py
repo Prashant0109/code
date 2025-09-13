@@ -1,0 +1,7 @@
+from django import forms
+
+class UsersForm(forms.Form):
+    name = forms.CharField()
+    email = forms.CharField()
+    subject = forms.CharField()
+    message = forms.CharField()

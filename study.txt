@@ -1,0 +1,78 @@
+
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 
+for i in range(1,6):
+    for j in range(i,0,-1):
+        print("*", end=" ")
+    print()
+
+for i in range(5,0,-1):
+    for k in range(i-1,0,-1):
+        print("*", end= " ")
+    print()
+        
+    
+	
+
+
+        * 
+      * * 
+    * * * 
+  * * * * 
+* * * * * 
+
+for i in range(1,6):
+   for j in range (5,i,-1):
+       print(" ", end= " ")
+   for k in range(i):
+       print("*" , end=" ")
+
+   print()
+   
+   
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 
+for i in range(1,6):
+    for j in range(6,i, -1):
+        print("*",end=" ")
+    
+    print()
+    
+	
+
+
+
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+for i in range(1,6):
+    for j in range(1,i+1):
+        print("*",end=" ")
+    
+    print()
+    
+	
+	
+	
+	
+	import numpy as n
+
+a = n.array([[33,55,67,88],[11,22,33,45]])
+
+#print(a[:])
+print(n.shape(a))
+print(n.size(a))
+print(n.ndim(a))
+print(a.dtype)
